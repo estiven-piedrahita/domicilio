@@ -113,3 +113,9 @@ tiempo = 30
 print(f"\nGracias {nombre} por tu pedido ")
 print(f"Tu {comida} llegará a {direccion} en aproximadamente {tiempo} minutos.")
 print("¡Esperamos que disfrutes tu comida! ")
+
+
+
+#CAMBIOS HECHOS
+def hola():
+    pass
